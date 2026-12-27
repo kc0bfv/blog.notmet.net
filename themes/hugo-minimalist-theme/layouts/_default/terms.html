@@ -1,5 +1,5 @@
 {{ partial "header" . }}
-    <a class="btn home" href="{{ .Site.BaseURL }}" title="{{ .Site.Data.l10n.article.back_to_home }}">&laquo; {{ .Site.Data.l10n.article.back_to_home }}</a>
+    <a class="btn home" href="{{ .Site.BaseURL }}" title="{{ hugo.Data.l10n.article.back_to_home }}">&laquo; {{ hugo.Data.l10n.article.back_to_home }}</a>
     <h2>{{ .Title }}:</h2>
     <ul>
     {{ $data := .Data }} {{ range $key, $value := .Data.Terms.ByCount }}

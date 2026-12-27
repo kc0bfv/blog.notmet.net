@@ -25,7 +25,7 @@ Here's my solution to this - this is the content in `layouts/archive/list.html`:
 
 ```
 {{ partial "header" . }}
-    <a class="btn home" href="{{ .Site.BaseURL }}" title="{{ .Site.Data.l10n.article.back_to_home }}">&laquo; {{ .Site.Data.l10n.article.back_to_home }}</a>
+    <a class="btn home" href="{{ .Site.BaseURL }}" title="{{ hugo.Data.l10n.article.back_to_home }}">&laquo; {{ hugo.Data.l10n.article.back_to_home }}</a>
 
     {{ $.Scratch.Set "open" 0 }}
     {{ $.Scratch.Set "month" 13 }}

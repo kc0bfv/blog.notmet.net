@@ -1,11 +1,11 @@
 <!doctype html>
-<html class="no-js" data-theme="dark" lang="{{ .Site.LanguageCode }}">
+<html class="no-js" data-theme="dark" lang="{{ .Site.Language.Locale }}">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <title>{{ with .Title }}{{ . }} &middot; {{end}}{{ .Site.Title }}</title>
         <meta name="author" content="{{ .Site.Params.Author.name }}">
-        <meta name="description" content="{{ $.Param "description" }}">
+        <meta name="description" content="{{ .Site.Params.Description }}">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         {{ template "_internal/opengraph.html" . }}
         {{ template "_internal/twitter_cards.html" . }}
