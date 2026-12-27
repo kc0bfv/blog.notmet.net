@@ -1,8 +1,10 @@
 baseURL = "https://blog.notmet.net/"
-languageCode = "en-us"
 title = "Karl's Blog"
 theme = "hugo-minimalist-theme"
 rssLimit = 20
+
+[languages.en]
+    locale = "en-US"
 
 [pagination]
     paginate = 10
